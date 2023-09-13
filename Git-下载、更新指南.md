@@ -1,6 +1,5 @@
 ## 安装
-### 切换到主题安装路径：
-
+### 切换到WordPress主题的安装路径：
 cd /PATH/TO/wp-content/themes/
 ### Git 下载主题：
 
