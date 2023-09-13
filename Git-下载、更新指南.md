@@ -4,7 +4,8 @@
 cd /PATH/TO/wp-content/themes/
 ### Git 下载主题：
 
-git clone https://github.com/yeyufan1996/Aurore.git
+git clone https://github.com/yeyufan1996/Aurore.git  
+
 这时最新版的主题已经放在 Sakura 文件夹里了，直接启用主题即可
 
 ## 更新
